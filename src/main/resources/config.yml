@@ -1,0 +1,54 @@
+# ShardShop configuration
+
+# How Shards are earned automatically for playtime.
+economy:
+  # How often (in minutes) a player online receives a Shard reward.
+  interval-minutes: 5
+  # How many Shards they receive each interval.
+  shards-per-interval: 1
+  # If true, only players with the permission below earn shards.
+  require-permission: false
+  permission: "shardshop.earn"
+
+storage:
+  file: data.yml
+
+# Shard Shop - the Drill and Sell Axe.
+shop:
+  drill:
+    price: 500
+    # How many times the drill can be used (each swing that breaks a block) before it breaks.
+    uses: 1000
+  sellaxe:
+    price: 900
+    # How many chests the Sell Axe can sell before it breaks.
+    uses: 10000
+
+# Shard Drill settings.
+drill:
+  # 1 = mines a 3x3 area, 2 = 5x5, etc. (centered on the block you break)
+  radius: 1
+  # What the drill looks like
+  material: NETHERITE_PICKAXE
+  # The drill breaks this many hours after it is bought (0 = never expires)
+  lifetime-hours: 24
+  # Amethyst sound effects while drilling
+  amethyst-sounds: true
+
+# Sell Axe settings.
+sellaxe:
+  enabled: true
+  material: GOLDEN_AXE
+  # Named / enchanted / lore items in the chest are never sold
+  skip-custom-items: true
+  show-sold-items: true
+
+# Sell Axe prices, in real money via Vault (NOT Shards). One entry per sellable
+# material. Anything not listed here stays in the chest.
+sell-prices:
+  COBBLESTONE: 0.5
+  COAL: 1.0
+  IRON_INGOT: 5.0
+  GOLD_INGOT: 8.0
+  DIAMOND: 50.0
+  EMERALD: 30.0

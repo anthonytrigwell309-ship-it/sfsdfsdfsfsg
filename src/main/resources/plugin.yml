@@ -1,0 +1,32 @@
+name: ShardShop
+version: 1.1.0
+main: com.vemomsmp.shardshop.ShardShopPlugin
+api-version: '1.20'
+author: VemomSMP
+softdepend: [PlaceholderAPI, Vault, Essentials, EssentialsX]
+
+commands:
+  shardshop:
+    description: Open the Shard shop
+    usage: /shardshop
+  shards:
+    description: Manage Shard balances
+    usage: /shards <give|take|set|balance> [player] [amount]
+  drill:
+    description: Give yourself or another player a Shard Drill
+    usage: /drill [player]
+    permission: shardshop.drill.command
+
+permissions:
+  shardshop.use:
+    description: Allows opening the shard shop and earning shards
+    default: true
+  shardshop.admin:
+    description: Allows giving/taking/setting shard balances
+    default: op
+  shardshop.earn:
+    description: Only used if economy.require-permission is set to true in config.yml
+    default: true
+  shardshop.drill.command:
+    description: Allows using /drill to spawn in a Shard Drill
+    default: op
